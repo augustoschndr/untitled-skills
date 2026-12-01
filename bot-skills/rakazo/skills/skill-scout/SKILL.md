@@ -1,6 +1,6 @@
 ---
 name: skill-scout
-description: Weekly skill scout for Baltha's skills library (run by the SKILO bot in Rakazo). Use every Monday at 8 AM São Paulo time, or when asked to "run the scout", to find new Claude and Grok skills on GitHub, open the numbered "SKILO #N" issue in augustoschndr/untitled-skills, email it, post the list in chat, and record which picks Baltha chooses.
+description: 'Weekly skill scout for Baltha''s skills library (run by the SKILO bot in Rakazo). Use every Monday at 8 AM São Paulo time, or when asked to "run the scout", to find new Claude and Grok skills on GitHub, open the numbered "SKILO #N" issue in augustoschndr/untitled-skills, email it, post the list in chat, and record which picks Baltha chooses.'
 ---
 
 # Skill scout (SKILO)
