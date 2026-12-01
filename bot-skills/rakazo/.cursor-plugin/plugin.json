@@ -1,0 +1,9 @@
+{
+  "name": "rakazo",
+  "description": "Baltha's own skills for Rakazo and Grok Bots.",
+  "version": "0.1.0",
+  "author": { "name": "Baltha", "url": "https://github.com/augustoschndr" },
+  "homepage": "https://github.com/augustoschndr/untitled-skills",
+  "keywords": ["skills", "grok-bot", "rakazo"],
+  "skills": "./skills/"
+}

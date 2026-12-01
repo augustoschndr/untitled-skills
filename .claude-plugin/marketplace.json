@@ -1,0 +1,34 @@
+{
+  "name": "untitled-skills",
+  "owner": { "name": "Baltha", "url": "https://github.com/augustoschndr" },
+  "metadata": {
+    "description": "Baltha's curated skills library for untitledfolderr.co: design, builder and office-docs plugins, plus pointers to linked tools.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "design",
+      "source": "./claude-skills/design",
+      "description": "Visual and UI design: de-slop interfaces, design systems, brand, banners, slides, shadcn, mobile app screens, generative art.",
+      "category": "design"
+    },
+    {
+      "name": "builder",
+      "source": "./claude-skills/builder",
+      "description": "Building with Claude: create skills and MCP servers, test web apps, use the Claude API, write developer docs, run deepsec scans.",
+      "category": "development"
+    },
+    {
+      "name": "office-docs",
+      "source": "./claude-skills/office-docs",
+      "description": "Word, PDF, PowerPoint and Excel files, plus co-authoring docs and internal comms.",
+      "category": "productivity"
+    },
+    {
+      "name": "scroll-world",
+      "source": { "source": "github", "repo": "oso95/scroll-world" },
+      "description": "Linked from upstream: immersive scroll-scrubbed landing pages generated with Higgsfield.",
+      "category": "design"
+    }
+  ]
+}

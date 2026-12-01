@@ -1,0 +1,17 @@
+{
+  "name": "builder",
+  "description": "Building with Claude: create skills and MCP servers, test web apps, use the Claude API, write developer docs, run deepsec scans.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Baltha",
+    "url": "https://github.com/augustoschndr"
+  },
+  "homepage": "https://github.com/augustoschndr/untitled-skills",
+  "license": "SEE LICENSE IN CREDITS.md",
+  "skills": "./skills/",
+  "keywords": [
+    "skills",
+    "grok-bot",
+    "rakazo"
+  ]
+}

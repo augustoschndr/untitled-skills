@@ -1,0 +1,17 @@
+{
+  "name": "office-docs",
+  "description": "Word, PDF, PowerPoint and Excel files, plus co-authoring docs and internal comms.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Baltha",
+    "url": "https://github.com/augustoschndr"
+  },
+  "homepage": "https://github.com/augustoschndr/untitled-skills",
+  "license": "SEE LICENSE IN CREDITS.md",
+  "skills": "./skills/",
+  "keywords": [
+    "skills",
+    "grok-bot",
+    "rakazo"
+  ]
+}

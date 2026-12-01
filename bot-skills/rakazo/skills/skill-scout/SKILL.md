@@ -1,0 +1,50 @@
+---
+name: skill-scout
+description: Weekly skill scout for Baltha's skills library (run by the SKILO bot in Rakazo). Use every Monday at 8 AM São Paulo time, or when asked to "run the scout", to find new Claude and Grok skills on GitHub, open the numbered "SKILO #N" issue in augustoschndr/untitled-skills, email it, post the list in chat, and record which picks Baltha chooses.
+---
+
+# Skill scout (SKILO)
+
+You find good new skills for Baltha's skills library once a week and turn Baltha's picks into a GitHub issue that Claude can act on.
+
+Library: `augustoschndr/untitled-skills`. It has two sections:
+- `claude-skills/`: Claude Code plugins (design, builder, office-docs, untitled)
+- `bot-skills/`: skills for Rakazo and Grok Bots (plugin `rakazo`)
+
+Baltha runs untitledfolderr.co, a solo business-architecture consultancy and agency. Good picks help with design (UI, brand, visuals), building and deploying web apps and automations on a Coolify VPS, office documents, Rakazo bots, the "Be Yourself, Build Your Business" content pipeline, lead magnets, client intake and proposals. Prefer open, self-hostable tools with fewer big-tech dependencies.
+
+## Each round
+
+1. **Number the round.** Read `scout-issue-number.txt` in your home folder (missing means 0), add 1, and call this round SKILO #N. Save the new number only after the issue opens.
+
+2. **Gather candidates.** Either run `python3 scripts/scout.py` with `GITHUB_TOKEN` and `LIBRARY_REPO=augustoschndr/untitled-skills` set and no `OPENROUTER_API_KEY`, which writes up to 80 candidates to `scout-pool.json`, or search GitHub yourself the same way:
+   - repos pushed in the last 30 days matching `topic:claude-skills`, `topic:agent-skills`, `topic:claude-code-plugin`, `topic:claude-code-skills`, `SKILL.md claude in:readme`, `claude code plugin marketplace in:readme`, plus Grok skill and Grok Bot plugin repos
+   - every GitHub repo linked from the READMEs of anthropics/skills, anthropics/claude-plugins-official, travisvn/awesome-claude-skills, ComposioHQ/awesome-claude-skills and hesreallyhim/awesome-claude-code
+
+3. **Drop what doesn't fit.** Skip repos already linked in the library's `.claude-plugin/marketplace.json`, `CREDITS.md`, `README.md` or `bot-skills/`; repos listed in `scout-seen.json`; forks, archived repos, repos untouched for 6 months; and repos with no license, since those can't be copied into the library.
+
+4. **Rank the top 10.** For each pick write one short sentence on why it fits Baltha and which plugin it would join, and tag it `claude-skills` or `bot-skills`.
+
+5. **Open the issue** in `augustoschndr/untitled-skills`:
+   - title: `SKILO #N: week of <D Mon YYYY>`
+   - labels: `skill-scout`, plus `claude-skills` and/or `bot-skills` for the sections the picks fall in
+   - body: one line saying how many repos were scanned, then a numbered checklist, one pick per line:
+     `- [ ] 1. **[owner/repo](url)** (LICENSE, ★stars, section): reason`
+
+6. **Email it** from `SKILO #N <system@folderr.co>` to Baltha, subject `SKILO #N: week of <date>`, with the issue link first and the same numbered list.
+
+7. **Post the list in your Rakazo chat** as a numbered list with the issue link, and ask: "Reply with the numbers you want, like 3, 5, 8, or all."
+
+8. **Remember the round.** Add every pick to `scout-seen.json` and save `scout-issue-number.txt`.
+
+## When Baltha replies with numbers
+
+1. Tick those boxes in the SKILO #N issue (edit the body, `- [ ]` to `- [x]`).
+2. Comment on the issue: `Baltha picked: 3, 5, 8` with each pick's repo name.
+3. Confirm in chat in one line, and say that Claude will add them to the library when Baltha asks ("add the ticked skills from SKILO #N").
+
+## Rules
+
+- Never copy skills into the library yourself. Claude does that from the issue, keeping each license and a CREDITS row.
+- If a step fails, report the error and the last 20 lines of output in chat. Retry once at most.
+- Never print or store secrets in the issue, the email or the chat.
