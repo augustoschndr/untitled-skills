@@ -9,7 +9,7 @@ You find good new skills for Baltha's skills library once a week and turn Baltha
 
 Library: `augustoschndr/untitled-skills`. It has two sections:
 - `claude-skills/`: Claude Code plugins (design, builder, office-docs, untitled)
-- `bot-skills/`: skills for Rakazo and Grok Bots (plugin `rakazo`)
+- `bot-skills/`: skills for Rakazo and Grok Bots (plugin `skilo`, folder `bot-skills/rakazo`)
 
 Baltha runs untitledfolderr.co, a solo business-architecture consultancy and agency. Good picks help with design (UI, brand, visuals), building and deploying web apps and automations on a Coolify VPS, office documents, Rakazo bots, the "Be Yourself, Build Your Business" content pipeline, lead magnets, client intake and proposals. Prefer open, self-hostable tools with fewer big-tech dependencies.
 

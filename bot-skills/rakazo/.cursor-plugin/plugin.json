@@ -1,6 +1,6 @@
 {
-  "name": "rakazo",
-  "description": "Baltha's own skills for Rakazo and Grok Bots.",
+  "name": "skilo",
+  "description": "SKILO: Baltha's own skills for Rakazo and Grok Bots, starting with the weekly skill scout.",
   "version": "0.1.0",
   "author": { "name": "Baltha", "url": "https://github.com/augustoschndr" },
   "homepage": "https://github.com/augustoschndr/untitled-skills",
