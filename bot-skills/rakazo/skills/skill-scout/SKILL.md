@@ -25,21 +25,25 @@ Baltha runs untitledfolderr.co, a solo business-architecture consultancy and age
 
 4. **Rank the top 10.** For each pick write one short sentence on why it fits Baltha and which plugin it would join, and tag it `claude-skills` or `bot-skills`.
 
-5. **Open the issue** in `augustoschndr/untitled-skills`:
+5. **Check for updates to copied skills.** Read `CREDITS.md`: each row is a skill copied from an upstream repo (the upstream name is in brackets when it was renamed). For each distinct upstream repo, list commits since the date in `scout-updates-since.txt` (missing means 2026-12-01, the day the library was copied) and keep only commits that change that skill's folder. Skip the linked tools in the README (scroll-world, claude-mem, headroom, cartographer), which update on their own. Number each updated skill U1, U2 and so on, with the upstream link and one plain line on what changed. If nothing changed, write "No updates this week."
+
+6. **Open the issue** in `augustoschndr/untitled-skills`:
    - title: `SKILO #N: week of <D Mon YYYY>`
    - labels: `skill-scout`, plus `claude-skills` and/or `bot-skills` for the sections the picks fall in
    - body: one line saying how many repos were scanned, then a numbered checklist, one pick per line:
      `- [ ] 1. **[owner/repo](url)** (LICENSE, ★stars, section): reason`
+   - then a section `## Updates available` with one checkbox per updated skill:
+     `- [ ] U1. **skill-name** ([upstream](url)): what changed`
 
-6. **Email it** from `SKILO #N <system@folderr.co>` to Baltha, subject `SKILO #N: week of <date>`, with the issue link first and the same numbered list.
+7. **Email it** from `SKILO #N <system@folderr.co>` to Baltha, subject `SKILO #N: week of <date>`, with the issue link first, the same numbered list, and the "Updates available" section.
 
-7. **Post the list in your Rakazo chat** as a numbered list with the issue link, and ask: "Reply with the numbers you want, like 3, 5, 8, or all."
+8. **Post the list in your Rakazo chat** as a numbered list with the issue link, and ask: "Reply with the numbers you want, like 3, 5, U1, or all."
 
-8. **Remember the round.** Add every pick to `scout-seen.json` and save `scout-issue-number.txt`.
+9. **Remember the round.** Add every pick to `scout-seen.json`, save `scout-issue-number.txt`, and save today's date to `scout-updates-since.txt`.
 
 ## When Baltha replies with numbers
 
-1. Tick those boxes in the SKILO #N issue (edit the body, `- [ ]` to `- [x]`).
+1. Tick those boxes in the SKILO #N issue, including any U numbers (edit the body, `- [ ]` to `- [x]`).
 2. Comment on the issue: `Baltha picked: 3, 5, 8` with each pick's repo name.
 3. Confirm in chat in one line, and say that Claude will add them to the library when Baltha asks ("add the ticked skills from SKILO #N").
 
