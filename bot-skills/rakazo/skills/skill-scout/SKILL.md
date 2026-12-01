@@ -1,6 +1,6 @@
 ---
 name: skill-scout
-description: Weekly skill scout for Baltha's skills library (run by the SKILO bot in Rakazo). Use every Monday at 8 AM São Paulo time, or when asked to "run the scout", to find new Claude and Grok skills on GitHub, open the numbered "SKILO #N" issue in augustoschndr/untitled-skills, email it, post the list in chat, and record which picks Baltha chooses.
+description: 'Weekly skill scout for Baltha''s skills library (run by the SKILO bot in Rakazo). Use every Monday at 8 AM São Paulo time, or when asked to "run the scout", to find new Claude and Grok skills on GitHub, open the numbered "SKILO #N" issue in augustoschndr/untitled-skills, email it, post the list in chat, and record which picks Baltha chooses.'
 ---
 
 # Skill scout (SKILO)
@@ -17,7 +17,7 @@ Baltha runs untitledfolderr.co, a solo business-architecture consultancy and age
 
 1. **Number the round.** Read `scout-issue-number.txt` in your home folder (missing means 0), add 1, and call this round SKILO #N. Save the new number only after the issue opens.
 
-2. **Gather candidates.** Either run `python3 scripts/scout.py` with `GITHUB_TOKEN` and `LIBRARY_REPO=augustoschndr/untitled-skills` set and no `OPENROUTER_API_KEY`, which writes up to 80 candidates to `scout-pool.json`, or search GitHub yourself the same way:
+2. **Gather candidates.** Either run the helper script `tools/skill-scout/scout.py` from the library repo (clone it or download that one file) with `GITHUB_TOKEN` and `LIBRARY_REPO=augustoschndr/untitled-skills` set and no `OPENROUTER_API_KEY`, which writes up to 80 candidates to `scout-pool.json`, or search GitHub yourself the same way:
    - repos pushed in the last 30 days matching `topic:claude-skills`, `topic:agent-skills`, `topic:claude-code-plugin`, `topic:claude-code-skills`, `SKILL.md claude in:readme`, `claude code plugin marketplace in:readme`, plus Grok skill and Grok Bot plugin repos
    - every GitHub repo linked from the READMEs of anthropics/skills, anthropics/claude-plugins-official, travisvn/awesome-claude-skills, ComposioHQ/awesome-claude-skills and hesreallyhim/awesome-claude-code
 
