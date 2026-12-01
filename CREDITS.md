@@ -1,0 +1,36 @@
+# Credits and licenses
+
+Every skill in this library was copied from an openly licensed upstream repository. Each skill folder keeps its upstream license as `LICENSE.txt`. Changes made here are limited to renaming a few skills so their names work as Claude Code skill names (noted below).
+
+| Plugin | Skill | Upstream | License |
+|---|---|---|---|
+| design | `algorithmic-art` | anthropics/skills | Apache-2.0 |
+| design | `appllama-app-design` | Appllama/appllama-skills (renamed from appllama-app-design-skill) | MIT |
+| design | `canvas-design` | anthropics/skills | Apache-2.0 |
+| design | `ckm-banner-design` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:banner-design) | MIT |
+| design | `ckm-brand` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:brand) | MIT |
+| design | `ckm-design` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:design) | MIT |
+| design | `ckm-design-system` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:design-system) | MIT |
+| design | `ckm-slides` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:slides) | MIT |
+| design | `ckm-ui-styling` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:ui-styling) | MIT |
+| design | `frontend-design` | anthropics/skills | Apache-2.0 |
+| design | `migrate-radix-to-base` | shadcn-ui/ui | MIT |
+| design | `shadcn` | shadcn-ui/ui | MIT |
+| design | `theme-factory` | anthropics/skills | Apache-2.0 |
+| design | `ui-ux-pro-max` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| design | `unslop` | heydamir/unslop | CC-BY-4.0 |
+| design | `web-artifacts-builder` | anthropics/skills | Apache-2.0 |
+| builder | `claude-api` | anthropics/skills | Apache-2.0 |
+| builder | `deepsec` | vercel-labs/deepsec | Apache-2.0 |
+| builder | `mcp-builder` | anthropics/skills | Apache-2.0 |
+| builder | `skill-creator` | anthropics/skills | Apache-2.0 |
+| builder | `technical-writer` | vercel-labs/deepsec | Apache-2.0 |
+| builder | `webapp-testing` | anthropics/skills | Apache-2.0 |
+| office-docs | `doc-coauthoring` | anthropics/skills | Apache-2.0 |
+| office-docs | `docx` | anthropics/skills | Apache-2.0 |
+| office-docs | `internal-comms` | anthropics/skills | Apache-2.0 |
+| office-docs | `pdf` | anthropics/skills | Apache-2.0 |
+| office-docs | `pptx` | anthropics/skills | Apache-2.0 |
+| office-docs | `xlsx` | anthropics/skills | Apache-2.0 |
+
+The `scroll-world` plugin is not copied: the marketplace installs it straight from [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT).
