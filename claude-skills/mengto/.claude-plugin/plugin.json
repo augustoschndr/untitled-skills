@@ -1,0 +1,11 @@
+{
+  "name": "mengto",
+  "description": "Meng To's skills: UI craft (liquid glass, no AI slop, design-first prompting) and video editing (shorts, tutorials, making-of films).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Baltha",
+    "url": "https://github.com/augustoschndr"
+  },
+  "homepage": "https://github.com/augustoschndr/untitled-skills",
+  "license": "SEE LICENSE IN CREDITS.md"
+}
