@@ -32,9 +32,8 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | office-docs | `pdf` | anthropics/skills | Apache-2.0 |
 | office-docs | `pptx` | anthropics/skills | Apache-2.0 |
 | office-docs | `xlsx` | anthropics/skills | Apache-2.0 |
-
 | threejs | `threejs-*` (13 skills) | cloudai-x/threejs-skills | MIT |
-| mengto | 19 skills from `agent-skills/ui` and `agent-skills/video-editing` | MengTo/Skills | MIT |
+| mengto | 19 skills from `agent-skills/ui` and `agent-skills/video-editing` (one row for the set; names in the README) | MengTo/Skills | MIT |
 
 Linked from upstream, not copied (the marketplace installs them straight from the author's repo):
 
@@ -46,3 +45,8 @@ Linked from upstream, not copied (the marketplace installs them straight from th
 | `emil` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 
 The `scroll-world` plugin is not copied: the marketplace installs it straight from [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT).
+
+Notes on bundled files inside copied skills:
+- `mengto` skills ship Geist fonts (SIL OFL 1.1, `OFL.txt` next to the fonts), sound effects under their own MIT notice, and three.js (MIT). `techniques-short` had its description quoted so its YAML front matter parses; nothing else was changed.
+- Not added from anthropics/skills: `brand-guidelines` (applies Anthropic's own brand, which would fight your identity), `academy-guide` and `discernment-nudge` (they add a nudge to every reply), `slack-gif-creator` (Slack only). Everything else from that repo was already here.
+- ui-ux-pro-max: the copy in `design` predates upstream's latest data files; refresh it in a separate change.

@@ -22,8 +22,8 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 | `threejs` | 3D on the web | threejs-fundamentals, -geometry, -materials, -lighting, -textures, -shaders, -animation, -loaders, -postprocessing, -interaction, -asset-pipeline, -react-three-fiber, -performance |
 | `mengto` | Meng To's UI craft and video editing | no-ai-design-slop, audit-ai-design-slop, design-first-ui-prompting, refract-liquid-glass, moss-glass-controls, shade-glass-button-press, segmented-field-menu, tiktok-post, short-release, room-short-9x16, long-video-to-short, techniques-short, making-of-film, project-to-tutorial-film and 5 more |
 | `taste-skill` | Company websites at a high taste bar (installed from upstream) | taste-skill |
-| `impeccable` | Polish, audit and critique commands plus the anti-slop patterns (installed from upstream) | impeccable |
-| `gsap` | GSAP animation, official (installed from upstream) | gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-utils, gsap-react, gsap-frameworks, gsap-performance |
+| `impeccable` | Polish, audit and critique commands plus the anti-slop patterns (installed from upstream; its hooks run a small checker after file edits) | impeccable |
+| `gsap-skills` | GSAP animation, official (installed from upstream) | gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-utils, gsap-react, gsap-frameworks, gsap-performance |
 | `emil` | Emil Kowalski's motion and UI craft (installed from upstream) | animate, choreograph, gestures, review-animations, improve-animations, apple-design, break-ui, prototype and 14 more |
 | `untitled` | Your own Claude skills (coming) | see `claude-skills/untitled/README.md` |
 
@@ -41,12 +41,12 @@ Where every skill came from, and its license, is in [CREDITS.md](CREDITS.md).
 
 ### Resources, not skills
 
-- [MengTo/Skills](https://github.com/MengTo/Skills) (MIT): 280 skills. Only the `ui` and `video-editing` folders are copied into `mengto`; the rest (3D, games, illustration, Mac, procedural film, Codex) stays upstream to keep the skill list sharp.
+- [MengTo/Skills](https://github.com/MengTo/Skills) (MIT): 280 skills. Only the `ui` and `video-editing` folders are copied into `mengto`; the rest (3D, games, illustration, media, Mac, procedural film, web design, workflow, Codex) stays upstream to keep the skill list sharp.
 - [ThreeUI](https://threeui.com) ([MengTo/threeui](https://github.com/MengTo/threeui), MIT): a browsable library of 3D/WebGL UI components. It's an app, not a skill, so it is linked here to copy components from.
 
 ### Claude cloud threads
 
-Cloud threads in the untitledfolderr.co project install every plugin in this marketplace when they start, and refresh it while they run (at most every 10 minutes, on a new message). Nothing to install by hand.
+Claude cloud threads install every plugin in this marketplace (except office-docs, which Claude has built in) through the cloud environment's setup script, and refresh them on each new message, at most every 10 minutes. That script lives in the Claude environment settings, not in this repo. Nothing to install by hand.
 
 ## Install
 
@@ -59,7 +59,15 @@ Inside Claude Code:
 /plugin install design@untitled-skills
 /plugin install builder@untitled-skills
 /plugin install office-docs@untitled-skills
+/plugin install threejs@untitled-skills
+/plugin install mengto@untitled-skills
+/plugin install taste-skill@untitled-skills
+/plugin install impeccable@untitled-skills
+/plugin install gsap-skills@untitled-skills
+/plugin install emil@untitled-skills
 ```
+
+`marketplace update` refreshes plugins you already have but does not install new ones: when a new plugin lands here, run its `/plugin install` once on each machine.
 
 Or from a terminal:
 
