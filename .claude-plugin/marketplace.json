@@ -64,14 +64,15 @@
     {
       "name": "impeccable",
       "source": {
-        "source": "github",
-        "repo": "pbakaus/impeccable"
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin"
       },
-      "description": "Linked from upstream: design fluency with 24 commands (polish, audit, critique) and the anti-slop patterns.",
+      "description": "Linked from upstream: design fluency with 24 commands (polish, audit, critique), 5 review agents and an anti-pattern detector that runs as hooks.",
       "category": "design"
     },
     {
-      "name": "gsap",
+      "name": "gsap-skills",
       "source": {
         "source": "github",
         "repo": "greensock/gsap-skills"
