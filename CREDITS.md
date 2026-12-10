@@ -33,4 +33,16 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | office-docs | `pptx` | anthropics/skills | Apache-2.0 |
 | office-docs | `xlsx` | anthropics/skills | Apache-2.0 |
 
+| threejs | `threejs-*` (13 skills) | cloudai-x/threejs-skills | MIT |
+| mengto | 19 skills from `agent-skills/ui` and `agent-skills/video-editing` | MengTo/Skills | MIT |
+
+Linked from upstream, not copied (the marketplace installs them straight from the author's repo):
+
+| Plugin | Upstream | License |
+|---|---|---|
+| `taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT |
+| `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 |
+| `gsap` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
+| `emil` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
+
 The `scroll-world` plugin is not copied: the marketplace installs it straight from [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT).

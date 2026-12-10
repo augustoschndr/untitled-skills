@@ -1,9 +1,12 @@
 {
   "name": "untitled-skills",
-  "owner": { "name": "Baltha", "url": "https://github.com/augustoschndr" },
+  "owner": {
+    "name": "Baltha",
+    "url": "https://github.com/augustoschndr"
+  },
   "metadata": {
     "description": "Baltha's curated skills library for untitledfolderr.co: design, builder and office-docs plugins, plus pointers to linked tools.",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
@@ -26,8 +29,63 @@
     },
     {
       "name": "scroll-world",
-      "source": { "source": "github", "repo": "oso95/scroll-world" },
+      "source": {
+        "source": "github",
+        "repo": "oso95/scroll-world"
+      },
       "description": "Linked from upstream: immersive scroll-scrubbed landing pages generated with Higgsfield.",
+      "category": "design"
+    },
+    {
+      "name": "threejs",
+      "source": "./claude-skills/threejs",
+      "description": "3D on the web with Three.js: scenes, materials, lighting, shaders, animation, React Three Fiber, performance.",
+      "category": "design"
+    },
+    {
+      "name": "mengto",
+      "source": "./claude-skills/mengto",
+      "description": "Meng To's UI craft and video-editing skills: liquid glass, no AI slop, shorts, tutorials, making-of films.",
+      "category": "design"
+    },
+    {
+      "name": "taste-skill",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/taste-skill"
+      ],
+      "description": "Linked from upstream: company websites at a high taste bar, checked in a real browser.",
+      "category": "design"
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      },
+      "description": "Linked from upstream: design fluency with 24 commands (polish, audit, critique) and the anti-slop patterns.",
+      "category": "design"
+    },
+    {
+      "name": "gsap",
+      "source": {
+        "source": "github",
+        "repo": "greensock/gsap-skills"
+      },
+      "description": "Linked from upstream: official GSAP skills for timelines, ScrollTrigger, plugins, React and performance.",
+      "category": "design"
+    },
+    {
+      "name": "emil",
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skills"
+      },
+      "description": "Linked from upstream: Emil Kowalski's skills for animation, motion, gestures, polish and design review.",
       "category": "design"
     }
   ]
