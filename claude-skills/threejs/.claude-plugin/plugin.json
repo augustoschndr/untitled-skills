@@ -1,0 +1,8 @@
+{
+  "name": "threejs",
+  "description": "3D on the web with Three.js: scenes, geometry, materials, lighting, shaders, animation, loaders, post-processing, React Three Fiber and performance.",
+  "version": "0.1.0",
+  "author": { "name": "Baltha", "url": "https://github.com/augustoschndr" },
+  "homepage": "https://github.com/augustoschndr/untitled-skills",
+  "license": "SEE LICENSE IN CREDITS.md"
+}
