@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Baltha's curated skills library for untitledfolderr.co: design, builder and office-docs plugins, plus pointers to linked tools.",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -87,6 +87,21 @@
         "repo": "emilkowalski/skills"
       },
       "description": "Linked from upstream: Emil Kowalski's skills for animation, motion, gestures, polish and design review.",
+      "category": "design"
+    },
+    {
+      "name": "imagegen-skills",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/imagegen-skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/imagegen-frontend-web",
+        "./skills/image-to-code",
+        "./skills/brandkit"
+      ],
+      "description": "Linked from upstream: generate website comps and brand kits as images, then build the page from the approved image.",
       "category": "design"
     }
   ]

@@ -15,7 +15,7 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 
 | Plugin | What it's for | Skills |
 |---|---|---|
-| `design` | Interfaces, brand and visuals | unslop, frontend-design, ui-ux-pro-max, ckm-design, ckm-brand, ckm-design-system, ckm-banner-design, ckm-slides, ckm-ui-styling, shadcn, migrate-radix-to-base, appllama-app-design, canvas-design, algorithmic-art, theme-factory, web-artifacts-builder |
+| `design` | Interfaces, brand and visuals | unslop, frontend-design, ui-ux-pro-max, ckm-design, ckm-brand, ckm-design-system, ckm-banner-design, ckm-slides, ckm-ui-styling, shadcn, migrate-radix-to-base, appllama-app-design, canvas-design, algorithmic-art, theme-factory, web-artifacts-builder, web-design-guidelines |
 | `builder` | Building with Claude | skill-creator, mcp-builder, webapp-testing, claude-api, technical-writer, deepsec |
 | `office-docs` | Office files and writing | docx, pdf, pptx, xlsx, doc-coauthoring, internal-comms |
 | `scroll-world` | Scroll-scrubbed landing pages (installed from upstream) | scroll-world |
@@ -25,6 +25,7 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 | `impeccable` | Polish, audit and critique commands plus the anti-slop patterns (installed from upstream; its hooks run a small checker after file edits) | impeccable |
 | `gsap-skills` | GSAP animation, official (installed from upstream) | gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-utils, gsap-react, gsap-frameworks, gsap-performance |
 | `emil` | Emil Kowalski's motion and UI craft (installed from upstream) | animate, choreograph, gestures, review-animations, improve-animations, apple-design, break-ui, prototype and 14 more |
+| `imagegen-skills` | Website comps and brand kits as images, then image-to-code (installed from upstream) | imagegen-frontend-web, image-to-code, brandkit |
 | `untitled` | Your own Claude skills (coming) | see `claude-skills/untitled/README.md` |
 
 ### Bot Skills
@@ -65,6 +66,7 @@ Inside Claude Code:
 /plugin install impeccable@untitled-skills
 /plugin install gsap-skills@untitled-skills
 /plugin install emil@untitled-skills
+/plugin install imagegen-skills@untitled-skills
 ```
 
 `marketplace update` refreshes plugins you already have but does not install new ones: when a new plugin lands here, run its `/plugin install` once on each machine.

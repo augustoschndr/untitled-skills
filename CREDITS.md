@@ -20,6 +20,7 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | design | `ui-ux-pro-max` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
 | design | `unslop` | heydamir/unslop | CC-BY-4.0 |
 | design | `web-artifacts-builder` | anthropics/skills | Apache-2.0 |
+| design | `web-design-guidelines` | vercel-labs/agent-skills | MIT |
 | builder | `claude-api` | anthropics/skills | Apache-2.0 |
 | builder | `deepsec` | vercel-labs/deepsec | Apache-2.0 |
 | builder | `mcp-builder` | anthropics/skills | Apache-2.0 |
@@ -43,6 +44,7 @@ Linked from upstream, not copied (the marketplace installs them straight from th
 | `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 |
 | `gsap` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
 | `emil` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
+| `imagegen-skills` | [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (imagegen-frontend-web, image-to-code, brandkit; mobile left out) | MIT |
 
 The `scroll-world` plugin is not copied: the marketplace installs it straight from [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT).
 
