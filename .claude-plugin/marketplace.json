@@ -103,6 +103,15 @@
       ],
       "description": "Linked from upstream: generate website comps and brand kits as images, then build the page from the approved image.",
       "category": "design"
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      },
+      "description": "Linked from upstream: lazy senior dev mode. The smallest complete change, no unrequested abstractions, a test for risky logic; plus audit, review and debt commands.",
+      "category": "development"
     }
   ]
 }
