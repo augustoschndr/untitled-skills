@@ -45,6 +45,7 @@ Linked from upstream, not copied (the marketplace installs them straight from th
 | `gsap` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
 | `emil` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `imagegen-skills` | [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (imagegen-frontend-web, image-to-code, brandkit; mobile left out) | MIT |
+| `ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT |
 
 The `scroll-world` plugin is not copied: the marketplace installs it straight from [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT).
 
