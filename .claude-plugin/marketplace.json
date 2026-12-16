@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Baltha's curated skills library for untitledfolderr.co: design, builder, content and office-docs plugins, plus pointers to linked tools.",
-    "version": "0.4.0"
+    "version": "0.4.1"
   },
   "plugins": [
     {
       "name": "design",
       "source": "./claude-skills/design",
-      "description": "Visual and UI design: de-slop interfaces, design systems, brand, banners, slides, shadcn, mobile app screens, generative art.",
+      "description": "Visual and UI design: de-slop interfaces, design systems, information architecture and navigation, brand, banners, slides, shadcn, mobile app screens, generative art.",
       "category": "design"
     },
     {
@@ -153,15 +153,8 @@
     },
     {
       "name": "gamification",
-      "source": {
-        "source": "github",
-        "repo": "omer-metin/skills-for-antigravity"
-      },
-      "strict": false,
-      "skills": [
-        "./skills/gamification-loops"
-      ],
-      "description": "Linked from upstream: points, streaks, progress and reward loops for apps that build a habit.",
+      "source": "./claude-skills/gamification",
+      "description": "Points, streaks, progress and reward loops for apps that build a habit.",
       "category": "development"
     }
   ]
