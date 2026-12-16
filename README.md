@@ -27,6 +27,10 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 | `emil` | Emil Kowalski's motion and UI craft (installed from upstream) | animate, choreograph, gestures, review-animations, improve-animations, apple-design, break-ui, prototype and 14 more |
 | `imagegen-skills` | Website comps and brand kits as images, then image-to-code (installed from upstream) | imagegen-frontend-web, image-to-code, brandkit |
 | `ponytail` | Lazy senior dev mode: smallest complete change, YAGNI, tests for risky logic (installed from upstream) | ponytail, ponytail-review, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-task-to-pr, ponytail-help |
+| `content` | Copy, organic social and content strategy | copywriting, copy-editing, social, content-strategy, marketing-psychology, launch |
+| `short-form` | Short-form video: hooks, scripts, Reels and Shorts (installed from upstream) | viral-hooks, viral-short-form, viral-short-form-ideas, viral-instagram-reels, viral-youtube-shorts, viral-captions-and-ctas |
+| `svelte` | Official Svelte 5 and SvelteKit skills (installed from upstream) | svelte-code-writer, svelte-core-bestpractices |
+| `gamification` | Streaks, points and reward loops for habit apps (installed from upstream, 1 skill) | gamification-loops |
 | `untitled` | Your own Claude skills (coming) | see `claude-skills/untitled/README.md` |
 
 ### Bot Skills
@@ -69,6 +73,10 @@ Inside Claude Code:
 /plugin install emil@untitled-skills
 /plugin install imagegen-skills@untitled-skills
 /plugin install ponytail@untitled-skills
+/plugin install content@untitled-skills
+/plugin install short-form@untitled-skills
+/plugin install svelte@untitled-skills
+/plugin install gamification@untitled-skills
 ```
 
 `marketplace update` refreshes plugins you already have but does not install new ones: when a new plugin lands here, run its `/plugin install` once on each machine.

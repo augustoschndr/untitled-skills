@@ -33,6 +33,12 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | office-docs | `pdf` | anthropics/skills | Apache-2.0 |
 | office-docs | `pptx` | anthropics/skills | Apache-2.0 |
 | office-docs | `xlsx` | anthropics/skills | Apache-2.0 |
+| content | `content-strategy` | coreyhaines31/marketingskills (evals folder left out) | MIT |
+| content | `copy-editing` | coreyhaines31/marketingskills (evals folder left out) | MIT |
+| content | `copywriting` | coreyhaines31/marketingskills (evals folder left out) | MIT |
+| content | `launch` | coreyhaines31/marketingskills (evals folder left out) | MIT |
+| content | `marketing-psychology` | coreyhaines31/marketingskills (evals folder left out) | MIT |
+| content | `social` | coreyhaines31/marketingskills (evals folder left out) | MIT |
 | threejs | `threejs-*` (13 skills) | cloudai-x/threejs-skills | MIT |
 | mengto | 19 skills from `agent-skills/ui` and `agent-skills/video-editing` (one row for the set; names in the README) | MengTo/Skills | MIT |
 
@@ -46,6 +52,9 @@ Linked from upstream, not copied (the marketplace installs them straight from th
 | `emil` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `imagegen-skills` | [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (imagegen-frontend-web, image-to-code, brandkit; mobile left out) | MIT |
 | `ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT |
+| `short-form` | [vyralcontent/content-skills](https://github.com/vyralcontent/content-skills) (TikTok skill left out) | MIT |
+| `svelte` | [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools) (svelte-code-writer, svelte-core-bestpractices; its MCP and language server are not installed) | MIT |
+| `gamification` | [omer-metin/skills-for-antigravity](https://github.com/omer-metin/skills-for-antigravity) (gamification-loops only) | Apache-2.0 |
 
 The `scroll-world` plugin is not copied: the marketplace installs it straight from [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT).
 
