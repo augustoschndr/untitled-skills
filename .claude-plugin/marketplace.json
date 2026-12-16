@@ -5,8 +5,8 @@
     "url": "https://github.com/augustoschndr"
   },
   "metadata": {
-    "description": "Baltha's curated skills library for untitledfolderr.co: design, builder and office-docs plugins, plus pointers to linked tools.",
-    "version": "0.3.0"
+    "description": "Baltha's curated skills library for untitledfolderr.co: design, builder, content and office-docs plugins, plus pointers to linked tools.",
+    "version": "0.4.0"
   },
   "plugins": [
     {
@@ -111,6 +111,57 @@
         "repo": "DietrichGebert/ponytail"
       },
       "description": "Linked from upstream: lazy senior dev mode. The smallest complete change, no unrequested abstractions, a test for risky logic; plus audit, review and debt commands.",
+      "category": "development"
+    },
+    {
+      "name": "content",
+      "source": "./claude-skills/content",
+      "description": "Content and copy: copywriting, copy editing, organic social, content strategy, marketing psychology and launches.",
+      "category": "marketing"
+    },
+    {
+      "name": "short-form",
+      "source": {
+        "source": "github",
+        "repo": "vyralcontent/content-skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/viral-hooks",
+        "./skills/viral-short-form",
+        "./skills/viral-short-form-ideas",
+        "./skills/viral-instagram-reels",
+        "./skills/viral-youtube-shorts",
+        "./skills/viral-captions-and-ctas"
+      ],
+      "description": "Linked from upstream: short-form video. Hooks, scripts, ideas, Reels, Shorts, captions and CTAs.",
+      "category": "marketing"
+    },
+    {
+      "name": "svelte",
+      "source": {
+        "source": "github",
+        "repo": "sveltejs/ai-tools"
+      },
+      "strict": false,
+      "skills": [
+        "./tools/skills/svelte-code-writer",
+        "./tools/skills/svelte-core-bestpractices"
+      ],
+      "description": "Linked from upstream: official Svelte 5 skills for writing and checking Svelte and SvelteKit code.",
+      "category": "development"
+    },
+    {
+      "name": "gamification",
+      "source": {
+        "source": "github",
+        "repo": "omer-metin/skills-for-antigravity"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/gamification-loops"
+      ],
+      "description": "Linked from upstream: points, streaks, progress and reward loops for apps that build a habit.",
       "category": "development"
     }
   ]
