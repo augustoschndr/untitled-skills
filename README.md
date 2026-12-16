@@ -15,7 +15,7 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 
 | Plugin | What it's for | Skills |
 |---|---|---|
-| `design` | Interfaces, brand and visuals | unslop, frontend-design, ui-ux-pro-max, ckm-design, ckm-brand, ckm-design-system, ckm-banner-design, ckm-slides, ckm-ui-styling, shadcn, migrate-radix-to-base, appllama-app-design, canvas-design, algorithmic-art, theme-factory, web-artifacts-builder, web-design-guidelines |
+| `design` | Interfaces, brand and visuals | unslop, frontend-design, ui-ux-pro-max, ckm-design, ckm-brand, ckm-design-system, ckm-banner-design, ckm-slides, ckm-ui-styling, shadcn, migrate-radix-to-base, information-architecture, navigation-patterns, appllama-app-design, canvas-design, algorithmic-art, theme-factory, web-artifacts-builder, web-design-guidelines |
 | `builder` | Building with Claude | skill-creator, mcp-builder, webapp-testing, claude-api, technical-writer, deepsec |
 | `office-docs` | Office files and writing | docx, pdf, pptx, xlsx, doc-coauthoring, internal-comms |
 | `scroll-world` | Scroll-scrubbed landing pages (installed from upstream) | scroll-world |
@@ -30,7 +30,7 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 | `content` | Copy, organic social and content strategy | copywriting, copy-editing, social, content-strategy, marketing-psychology, launch |
 | `short-form` | Short-form video: hooks, scripts, Reels and Shorts (installed from upstream) | viral-hooks, viral-short-form, viral-short-form-ideas, viral-instagram-reels, viral-youtube-shorts, viral-captions-and-ctas |
 | `svelte` | Official Svelte 5 and SvelteKit skills (installed from upstream) | svelte-code-writer, svelte-core-bestpractices |
-| `gamification` | Streaks, points and reward loops for habit apps (installed from upstream, 1 skill) | gamification-loops |
+| `gamification` | Streaks, points and reward loops for habit apps | gamification-loops |
 | `untitled` | Your own Claude skills (coming) | see `claude-skills/untitled/README.md` |
 
 ### Bot Skills

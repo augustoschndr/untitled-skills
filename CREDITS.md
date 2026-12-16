@@ -14,6 +14,8 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | design | `ckm-slides` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:slides) | MIT |
 | design | `ckm-ui-styling` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:ui-styling) | MIT |
 | design | `frontend-design` | anthropics/skills | Apache-2.0 |
+| design | `information-architecture` | Owl-Listener/designer-skills (from its ux-strategy plugin) | MIT |
+| design | `navigation-patterns` | Owl-Listener/designer-skills (from its interaction-design plugin) | MIT |
 | design | `migrate-radix-to-base` | shadcn-ui/ui | MIT |
 | design | `shadcn` | shadcn-ui/ui | MIT |
 | design | `theme-factory` | anthropics/skills | Apache-2.0 |
@@ -39,6 +41,7 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | content | `launch` | coreyhaines31/marketingskills (evals folder left out) | MIT |
 | content | `marketing-psychology` | coreyhaines31/marketingskills (evals folder left out) | MIT |
 | content | `social` | coreyhaines31/marketingskills (evals folder left out) | MIT |
+| gamification | `gamification-loops` | omer-metin/skills-for-antigravity (copied, not linked: the link installed all 460 of its skills) | Apache-2.0 |
 | threejs | `threejs-*` (13 skills) | cloudai-x/threejs-skills | MIT |
 | mengto | 19 skills from `agent-skills/ui` and `agent-skills/video-editing` (one row for the set; names in the README) | MengTo/Skills | MIT |
 
@@ -54,7 +57,6 @@ Linked from upstream, not copied (the marketplace installs them straight from th
 | `ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT |
 | `short-form` | [vyralcontent/content-skills](https://github.com/vyralcontent/content-skills) (TikTok skill left out) | MIT |
 | `svelte` | [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools) (svelte-code-writer, svelte-core-bestpractices; its MCP and language server are not installed) | MIT |
-| `gamification` | [omer-metin/skills-for-antigravity](https://github.com/omer-metin/skills-for-antigravity) (gamification-loops only) | Apache-2.0 |
 
 The `scroll-world` plugin is not copied: the marketplace installs it straight from [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT).
 
