@@ -1,6 +1,6 @@
 # Credits and licenses
 
-Every skill in this library was copied from an openly licensed upstream repository. Each skill folder keeps its upstream license as `LICENSE.txt`. Changes made here are limited to renaming a few skills so their names work as Claude Code skill names (noted below).
+Every skill in this library was copied from an openly licensed upstream repository. Each skill folder keeps its upstream license as `LICENSE.txt`. Changes made here are limited to renaming a few skills so their names work as Claude Code skill names, and to house notes for untitledfolderr.co apps added to a few skills (both noted below).
 
 | Plugin | Skill | Upstream | License |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | design | `unslop` | heydamir/unslop | CC-BY-4.0 |
 | design | `web-artifacts-builder` | anthropics/skills | Apache-2.0 |
 | design | `web-design-guidelines` | vercel-labs/agent-skills | MIT |
+| design | `responsive-strategy` | batuhankarasakal/Skills (house section for untitledfolderr.co apps added on top; shorter description) | MIT |
 | builder | `claude-api` | anthropics/skills | Apache-2.0 |
 | builder | `deepsec` | vercel-labs/deepsec | Apache-2.0 |
 | builder | `mcp-builder` | anthropics/skills | Apache-2.0 |

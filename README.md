@@ -15,7 +15,7 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 
 | Plugin | What it's for | Skills |
 |---|---|---|
-| `design` | Interfaces, brand and visuals | unslop, frontend-design, ui-ux-pro-max, ckm-design, ckm-brand, ckm-design-system, ckm-banner-design, ckm-slides, ckm-ui-styling, shadcn, migrate-radix-to-base, information-architecture, navigation-patterns, appllama-app-design, canvas-design, algorithmic-art, theme-factory, web-artifacts-builder, web-design-guidelines |
+| `design` | Interfaces, brand and visuals | unslop, frontend-design, ui-ux-pro-max, ckm-design, ckm-brand, ckm-design-system, ckm-banner-design, ckm-slides, ckm-ui-styling, shadcn, migrate-radix-to-base, information-architecture, navigation-patterns, appllama-app-design, canvas-design, algorithmic-art, theme-factory, web-artifacts-builder, web-design-guidelines, responsive-strategy |
 | `builder` | Building with Claude | skill-creator, mcp-builder, webapp-testing, claude-api, technical-writer, deepsec |
 | `office-docs` | Office files and writing | docx, pdf, pptx, xlsx, doc-coauthoring, internal-comms |
 | `scroll-world` | Scroll-scrubbed landing pages (installed from upstream) | scroll-world |
