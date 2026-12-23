@@ -12,7 +12,7 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | design | `ckm-design` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:design) | MIT |
 | design | `ckm-design-system` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:design-system) | MIT |
 | design | `ckm-slides` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:slides) | MIT |
-| design | `ckm-ui-styling` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:ui-styling) | MIT |
+| design | `ckm-ui-styling` | nextlevelbuilder/ui-ux-pro-max-skill (renamed from ckm:ui-styling; `.coverage` file left out) | MIT |
 | design | `frontend-design` | anthropics/skills | Apache-2.0 |
 | design | `information-architecture` | Owl-Listener/designer-skills (from its ux-strategy plugin) | MIT |
 | design | `navigation-patterns` | Owl-Listener/designer-skills (from its interaction-design plugin) | MIT |
@@ -23,9 +23,9 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | design | `unslop` | heydamir/unslop | CC-BY-4.0 |
 | design | `web-artifacts-builder` | anthropics/skills | Apache-2.0 |
 | design | `web-design-guidelines` | vercel-labs/agent-skills | MIT |
-| design | `responsive-strategy` | batuhankarasakal/Skills (house section for untitledfolderr.co apps added on top; shorter description) | MIT |
+| design | `responsive-strategy` | batuhankarasakal/Skills (house section for untitledfolderr.co apps added on top; shorter description; `agents/` folder left out) | MIT |
 | builder | `claude-api` | anthropics/skills | Apache-2.0 |
-| builder | `deepsec` | vercel-labs/deepsec | Apache-2.0 |
+| builder | `deepsec` | vercel-labs/deepsec (the `SKILL.md` at the repo root) | Apache-2.0 |
 | builder | `mcp-builder` | anthropics/skills | Apache-2.0 |
 | builder | `skill-creator` | anthropics/skills | Apache-2.0 |
 | builder | `technical-writer` | vercel-labs/deepsec | Apache-2.0 |
@@ -64,4 +64,4 @@ The `scroll-world` plugin is not copied: the marketplace installs it straight fr
 Notes on bundled files inside copied skills:
 - `mengto` skills ship Geist fonts (SIL OFL 1.1, `OFL.txt` next to the fonts), sound effects under their own MIT notice, and three.js (MIT). `techniques-short` had its description quoted so its YAML front matter parses; nothing else was changed.
 - Not added from anthropics/skills: `brand-guidelines` (applies Anthropic's own brand, which would fight your identity), `academy-guide` and `discernment-nudge` (they add a nudge to every reply), `slack-gif-creator` (Slack only). Everything else from that repo was already here.
-- ui-ux-pro-max: the copy in `design` predates upstream's latest data files; refresh it in a separate change.
+- Refreshed from upstream on 2026-12-23: `claude-api` (anthropics/skills@719bc4d), `ui-ux-pro-max` and `ckm-*` (nextlevelbuilder/ui-ux-pro-max-skill@8b5fb8c), `unslop` (heydamir/unslop@7b01aa9), `shadcn` (shadcn-ui/ui@b37b8de), `threejs-*` (cloudai-x/threejs-skills@bf10113). In `ckm-*`, paths to sibling skills use the renamed `ckm-` names.
