@@ -8,8 +8,27 @@ NO hardcoded colors, fonts, or spacing allowed
 
 import argparse
 import json
+import os
+from html import escape
 from pathlib import Path
 from datetime import datetime
+from urllib.parse import quote
+
+
+def _e(value, default=''):
+    """HTML-escape a user-supplied value for safe embedding in HTML content."""
+    return escape(str(value if value is not None else default))
+
+
+def _safe_url(url, default='#'):
+    """Validate and escape a URL for use in href attributes.
+
+    Only allows http://, https://, #, and / schemes to prevent
+    javascript: URI injection (CWE-79).
+    """
+    if url and str(url).strip().lower().startswith(('http://', 'https://', '#', '/')):
+        return escape(str(url), quote=True)
+    return default
 
 # Paths
 SCRIPT_DIR = Path(__file__).parent
@@ -412,16 +431,16 @@ def generate_title_slide(data):
     """Title slide with gradient headline"""
     return f'''
     <section class="slide slide--glow flex flex-col items-center justify-center text-center">
-        <div class="badge mb-6">{data.get('badge', 'Pitch Deck')}</div>
-        <h1 class="slide-title mb-6">{data.get('title', 'Your Title Here')}</h1>
-        <p class="slide-subheading mb-8">{data.get('subtitle', 'Your compelling subtitle')}</p>
+        <div class="badge mb-6">{_e(data.get('badge', 'Pitch Deck'))}</div>
+        <h1 class="slide-title mb-6">{_e(data.get('title', 'Your Title Here'))}</h1>
+        <p class="slide-subheading mb-8">{_e(data.get('subtitle', 'Your compelling subtitle'))}</p>
         <div class="flex gap-4">
-            <a href="#" class="btn btn-primary">{data.get('cta', 'Get Started')}</a>
-            <a href="#" class="btn btn-secondary">{data.get('secondary_cta', 'Learn More')}</a>
+            <a href="#" class="btn btn-primary">{_e(data.get('cta', 'Get Started'))}</a>
+            <a href="#" class="btn btn-secondary">{_e(data.get('secondary_cta', 'Learn More'))}</a>
         </div>
         <div class="slide-footer">
-            <span>{data.get('company', 'Company Name')}</span>
-            <span>{data.get('date', datetime.now().strftime('%B %Y'))}</span>
+            <span>{_e(data.get('company', 'Company Name'))}</span>
+            <span>{_e(data.get('date', datetime.now().strftime('%B %Y')))}</span>
         </div>
     </section>
     '''
@@ -432,27 +451,27 @@ def generate_problem_slide(data):
     return f'''
     <section class="slide slide--surface">
         <div class="badge mb-6">The Problem</div>
-        <h2 class="slide-heading mb-8">{data.get('headline', 'The problem your audience faces')}</h2>
+        <h2 class="slide-heading mb-8">{_e(data.get('headline', 'The problem your audience faces'))}</h2>
         <div class="grid grid-3 gap-8">
             <div class="card">
                 <div class="text-primary" style="font-size: var(--primitive-fontSize-4xl); margin-bottom: var(--primitive-spacing-4);">01</div>
-                <h4 style="margin-bottom: var(--primitive-spacing-2); font-size: var(--primitive-fontSize-xl);">{data.get('pain_1_title', 'Pain Point 1')}</h4>
-                <p class="text-muted">{data.get('pain_1_desc', 'Description of the first pain point')}</p>
+                <h4 style="margin-bottom: var(--primitive-spacing-2); font-size: var(--primitive-fontSize-xl);">{_e(data.get('pain_1_title', 'Pain Point 1'))}</h4>
+                <p class="text-muted">{_e(data.get('pain_1_desc', 'Description of the first pain point'))}</p>
             </div>
             <div class="card">
                 <div class="text-secondary" style="font-size: var(--primitive-fontSize-4xl); margin-bottom: var(--primitive-spacing-4);">02</div>
-                <h4 style="margin-bottom: var(--primitive-spacing-2); font-size: var(--primitive-fontSize-xl);">{data.get('pain_2_title', 'Pain Point 2')}</h4>
-                <p class="text-muted">{data.get('pain_2_desc', 'Description of the second pain point')}</p>
+                <h4 style="margin-bottom: var(--primitive-spacing-2); font-size: var(--primitive-fontSize-xl);">{_e(data.get('pain_2_title', 'Pain Point 2'))}</h4>
+                <p class="text-muted">{_e(data.get('pain_2_desc', 'Description of the second pain point'))}</p>
             </div>
             <div class="card">
                 <div class="text-accent" style="font-size: var(--primitive-fontSize-4xl); margin-bottom: var(--primitive-spacing-4);">03</div>
-                <h4 style="margin-bottom: var(--primitive-spacing-2); font-size: var(--primitive-fontSize-xl);">{data.get('pain_3_title', 'Pain Point 3')}</h4>
-                <p class="text-muted">{data.get('pain_3_desc', 'Description of the third pain point')}</p>
+                <h4 style="margin-bottom: var(--primitive-spacing-2); font-size: var(--primitive-fontSize-xl);">{_e(data.get('pain_3_title', 'Pain Point 3'))}</h4>
+                <p class="text-muted">{_e(data.get('pain_3_desc', 'Description of the third pain point'))}</p>
             </div>
         </div>
         <div class="slide-footer">
-            <span>{data.get('company', 'Company Name')}</span>
-            <span>{data.get('page', '2')}</span>
+            <span>{_e(data.get('company', 'Company Name'))}</span>
+            <span>{_e(data.get('page', '2'))}</span>
         </div>
     </section>
     '''
@@ -463,28 +482,28 @@ def generate_solution_slide(data):
     return f'''
     <section class="slide">
         <div class="badge mb-6">The Solution</div>
-        <h2 class="slide-heading mb-8">{data.get('headline', 'How we solve this')}</h2>
+        <h2 class="slide-heading mb-8">{_e(data.get('headline', 'How we solve this'))}</h2>
         <div class="flex gap-8" style="flex: 1;">
             <div style="flex: 1;">
                 <div class="feature-item">
                     <div class="feature-icon">&#10003;</div>
                     <div class="feature-content">
-                        <h4>{data.get('feature_1_title', 'Feature 1')}</h4>
-                        <p>{data.get('feature_1_desc', 'Description of feature 1')}</p>
+                        <h4>{_e(data.get('feature_1_title', 'Feature 1'))}</h4>
+                        <p>{_e(data.get('feature_1_desc', 'Description of feature 1'))}</p>
                     </div>
                 </div>
                 <div class="feature-item">
                     <div class="feature-icon">&#10003;</div>
                     <div class="feature-content">
-                        <h4>{data.get('feature_2_title', 'Feature 2')}</h4>
-                        <p>{data.get('feature_2_desc', 'Description of feature 2')}</p>
+                        <h4>{_e(data.get('feature_2_title', 'Feature 2'))}</h4>
+                        <p>{_e(data.get('feature_2_desc', 'Description of feature 2'))}</p>
                     </div>
                 </div>
                 <div class="feature-item">
                     <div class="feature-icon">&#10003;</div>
                     <div class="feature-content">
-                        <h4>{data.get('feature_3_title', 'Feature 3')}</h4>
-                        <p>{data.get('feature_3_desc', 'Description of feature 3')}</p>
+                        <h4>{_e(data.get('feature_3_title', 'Feature 3'))}</h4>
+                        <p>{_e(data.get('feature_3_desc', 'Description of feature 3'))}</p>
                     </div>
                 </div>
             </div>
@@ -496,8 +515,8 @@ def generate_solution_slide(data):
             </div>
         </div>
         <div class="slide-footer">
-            <span>{data.get('company', 'Company Name')}</span>
-            <span>{data.get('page', '3')}</span>
+            <span>{_e(data.get('company', 'Company Name'))}</span>
+            <span>{_e(data.get('page', '3'))}</span>
         </div>
     </section>
     '''
@@ -514,24 +533,36 @@ def generate_metrics_slide(data):
 
     metrics_html = ''.join([f'''
         <div class="card metric">
-            <div class="metric-value">{m['value']}</div>
-            <div class="metric-label">{m['label']}</div>
+            <div class="metric-value">{_e(m.get('value', ''))}</div>
+            <div class="metric-label">{_e(m.get('label', ''))}</div>
         </div>
     ''' for m in metrics[:4]])
 
     return f'''
     <section class="slide slide--surface slide--glow">
         <div class="badge mb-6">Traction</div>
-        <h2 class="slide-heading mb-8 text-center">{data.get('headline', 'Our Growth')}</h2>
+        <h2 class="slide-heading mb-8 text-center">{_e(data.get('headline', 'Our Growth'))}</h2>
         <div class="grid grid-4 gap-6" style="flex: 1; align-items: center;">
             {metrics_html}
         </div>
         <div class="slide-footer">
-            <span>{data.get('company', 'Company Name')}</span>
-            <span>{data.get('page', '4')}</span>
+            <span>{_e(data.get('company', 'Company Name'))}</span>
+            <span>{_e(data.get('page', '4'))}</span>
         </div>
     </section>
     '''
+
+
+def _bar_height(value):
+    """Bar height as an int percentage.
+
+    Accepts ints, floats and numeric strings such as "62.5" or "75%".
+    A value that is not a finite number draws an empty bar.
+    """
+    try:
+        return int(float(str(value).strip().rstrip('%')))
+    except (ValueError, OverflowError):
+        return 0
 
 
 def generate_chart_slide(data):
@@ -544,25 +575,25 @@ def generate_chart_slide(data):
     ])
 
     bars_html = ''.join([f'''
-        <div class="bar" style="height: {b['value']}%;">
-            <span class="bar-value">{b.get('display', str(b['value']) + '%')}</span>
-            <span class="bar-label">{b['label']}</span>
+        <div class="bar" style="height: {_bar_height(b.get('value', 0))}%;">
+            <span class="bar-value">{_e(b.get('display', str(b.get('value', 0)).strip().rstrip('%') + '%'))}</span>
+            <span class="bar-label">{_e(b.get('label', ''))}</span>
         </div>
     ''' for b in bars])
 
     return f'''
     <section class="slide">
-        <div class="badge mb-6">{data.get('badge', 'Growth')}</div>
-        <h2 class="slide-heading mb-8">{data.get('headline', 'Revenue Growth')}</h2>
+        <div class="badge mb-6">{_e(data.get('badge', 'Growth'))}</div>
+        <h2 class="slide-heading mb-8">{_e(data.get('headline', 'Revenue Growth'))}</h2>
         <div class="chart-container" style="flex: 1;">
-            <div class="chart-title">{data.get('chart_title', 'Quarterly Revenue')}</div>
+            <div class="chart-title">{_e(data.get('chart_title', 'Quarterly Revenue'))}</div>
             <div class="bar-chart" style="flex: 1; padding-bottom: 40px;">
                 {bars_html}
             </div>
         </div>
         <div class="slide-footer">
-            <span>{data.get('company', 'Company Name')}</span>
-            <span>{data.get('page', '5')}</span>
+            <span>{_e(data.get('company', 'Company Name'))}</span>
+            <span>{_e(data.get('page', '5'))}</span>
         </div>
     </section>
     '''
@@ -574,13 +605,13 @@ def generate_testimonial_slide(data):
     <section class="slide slide--surface flex flex-col justify-center">
         <div class="badge mb-6">What They Say</div>
         <div class="testimonial" style="max-width: 900px;">
-            <p class="testimonial-quote">"{data.get('quote', 'This product changed how we work. Incredible results.')}"</p>
-            <p class="testimonial-author">{data.get('author', 'Jane Doe')}</p>
-            <p class="testimonial-role">{data.get('role', 'CEO, Example Company')}</p>
+            <p class="testimonial-quote">"{_e(data.get('quote', 'This product changed how we work. Incredible results.'))}"</p>
+            <p class="testimonial-author">{_e(data.get('author', 'Jane Doe'))}</p>
+            <p class="testimonial-role">{_e(data.get('role', 'CEO, Example Company'))}</p>
         </div>
         <div class="slide-footer">
-            <span>{data.get('company', 'Company Name')}</span>
-            <span>{data.get('page', '6')}</span>
+            <span>{_e(data.get('company', 'Company Name'))}</span>
+            <span>{_e(data.get('page', '6'))}</span>
         </div>
     </section>
     '''
@@ -590,14 +621,14 @@ def generate_cta_slide(data):
     """Closing CTA slide"""
     return f'''
     <section class="slide slide--gradient flex flex-col items-center justify-center text-center">
-        <h2 class="slide-heading mb-6" style="color: var(--color-foreground);">{data.get('headline', 'Ready to get started?')}</h2>
-        <p class="slide-body mb-8" style="color: rgba(255,255,255,0.8);">{data.get('subheadline', 'Join thousands of teams already using our solution.')}</p>
+        <h2 class="slide-heading mb-6" style="color: var(--color-foreground);">{_e(data.get('headline', 'Ready to get started?'))}</h2>
+        <p class="slide-body mb-8" style="color: rgba(255,255,255,0.8);">{_e(data.get('subheadline', 'Join thousands of teams already using our solution.'))}</p>
         <div class="flex gap-4">
-            <a href="{data.get('cta_url', '#')}" class="btn" style="background: var(--color-foreground); color: var(--color-primary);">{data.get('cta', 'Start Free Trial')}</a>
+            <a href="{_safe_url(data.get('cta_url', '#'))}" class="btn" style="background: var(--color-foreground); color: var(--color-primary);">{_e(data.get('cta', 'Start Free Trial'))}</a>
         </div>
         <div class="slide-footer" style="border-color: rgba(255,255,255,0.2); color: rgba(255,255,255,0.6);">
-            <span>{data.get('contact', 'contact@example.com')}</span>
-            <span>{data.get('website', 'www.example.com')}</span>
+            <span>{_e(data.get('contact', 'contact@example.com'))}</span>
+            <span>{_e(data.get('website', 'www.example.com'))}</span>
         </div>
     </section>
     '''
@@ -617,7 +648,24 @@ SLIDE_GENERATORS = {
 }
 
 
-def generate_deck(slides_data, title="Pitch Deck"):
+def tokens_css_href(output_path=None):
+    """Href from the generated deck to design-tokens.css.
+
+    The link is relative to the folder the deck is written to, so a deck saved
+    with --output anywhere in the project still loads the tokens. Without an
+    output path the default location (assets/designs/slides) is assumed.
+    """
+    default = "../../../assets/design-tokens.css"
+    if output_path is None:
+        return default
+    try:
+        relative = os.path.relpath(TOKENS_CSS, Path(output_path).resolve().parent)
+    except ValueError:  # different drive on Windows: no relative path exists
+        return TOKENS_CSS.as_uri()
+    return quote(Path(relative).as_posix())  # folder names may hold "#" or "%"
+
+
+def generate_deck(slides_data, title="Pitch Deck", output_path=None):
     """Generate complete deck from slide data list"""
     slides_html = ""
     for slide in slides_data:
@@ -628,11 +676,11 @@ def generate_deck(slides_data, title="Pitch Deck"):
         else:
             print(f"Warning: Unknown slide type '{slide_type}'")
 
-    # Calculate relative path to tokens CSS
-    tokens_rel_path = "../../../assets/design-tokens.css"
+    # Relative path to tokens CSS, from where the deck will be saved
+    tokens_rel_path = tokens_css_href(output_path)
 
     return SLIDE_TEMPLATE.format(
-        title=title,
+        title=escape(str(title)),
         tokens_css_path=tokens_rel_path,
         slides_content=slides_html
     )
@@ -727,20 +775,18 @@ def main():
             }
         ]
 
-        html = generate_deck(demo_slides, "ClaudeKit Marketing - Pitch Deck")
-
         OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
         output_path = OUTPUT_DIR / f"demo-pitch-{datetime.now().strftime('%y%m%d')}.html"
+        html = generate_deck(demo_slides, "ClaudeKit Marketing - Pitch Deck", output_path)
         output_path.write_text(html, encoding='utf-8')
         print(f"Demo deck generated: {output_path}")
 
     elif args.json:
-        with open(args.json, 'r') as f:
+        with open(args.json, 'r', encoding='utf-8') as f:
             data = json.load(f)
 
-        html = generate_deck(data.get('slides', []), data.get('title', 'Presentation'))
-
         output_path = Path(args.output) if args.output else OUTPUT_DIR / f"deck-{datetime.now().strftime('%y%m%d-%H%M')}.html"
+        html = generate_deck(data.get('slides', []), data.get('title', 'Presentation'), output_path)
         output_path.parent.mkdir(parents=True, exist_ok=True)
         output_path.write_text(html, encoding='utf-8')
         print(f"Deck generated: {output_path}")
