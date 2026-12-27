@@ -1,9 +1,9 @@
 # untitled (your own skills)
 
-This is where Baltha's own skills go: Rakazo bots, Be Yourself / Build Your Business, Smooth Operator, Sovereignty Audit, and so on.
+Baltha's own skills, written for untitledfolderr.co rather than copied from upstream: Rakazo bots, Be Yourself / Build Your Business, Smooth Operator, Sovereignty Audit, and so on.
 
-It is not in the marketplace yet because it has no skills. To add the first one:
+| Skill | What it does |
+|---|---|
+| `review-before-handoff` | An independent, fresh-context review of every pull request before Baltha is asked to look, with what it found named in the handoff. |
 
-1. Create `claude-skills/untitled/skills/<skill-name>/SKILL.md` (start from `skill-creator` in the builder plugin).
-2. Add `claude-skills/untitled/.claude-plugin/plugin.json` (copy one from `claude-skills/design`).
-3. Add an `untitled` entry to `.claude-plugin/marketplace.json`.
+To add one: create `skills/<skill-name>/SKILL.md` (start from `skill-creator` in the builder plugin), then bump the version in both `plugin.json` files.

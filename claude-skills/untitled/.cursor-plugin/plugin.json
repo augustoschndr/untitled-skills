@@ -1,0 +1,17 @@
+{
+  "name": "untitled",
+  "description": "Baltha's own skills: how Claude works for untitledfolderr.co.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Baltha",
+    "url": "https://github.com/augustoschndr"
+  },
+  "homepage": "https://github.com/augustoschndr/untitled-skills",
+  "license": "UNLICENSED",
+  "skills": "./skills/",
+  "keywords": [
+    "skills",
+    "grok-bot",
+    "rakazo"
+  ]
+}

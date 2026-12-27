@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Baltha's curated skills library for untitledfolderr.co: design, builder, content and office-docs plugins, plus pointers to linked tools.",
-    "version": "0.4.1"
+    "version": "0.5.0"
   },
   "plugins": [
     {
@@ -156,6 +156,12 @@
       "source": "./claude-skills/gamification",
       "description": "Points, streaks, progress and reward loops for apps that build a habit.",
       "category": "development"
+    },
+    {
+      "name": "untitled",
+      "source": "./claude-skills/untitled",
+      "description": "Baltha's own skills: how Claude works for untitledfolderr.co, starting with the review pass before every handoff.",
+      "category": "productivity"
     }
   ]
 }
