@@ -31,7 +31,7 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 | `short-form` | Short-form video: hooks, scripts, Reels and Shorts (installed from upstream) | viral-hooks, viral-short-form, viral-short-form-ideas, viral-instagram-reels, viral-youtube-shorts, viral-captions-and-ctas |
 | `svelte` | Official Svelte 5 and SvelteKit skills (installed from upstream) | svelte-code-writer, svelte-core-bestpractices |
 | `gamification` | Streaks, points and reward loops for habit apps | gamification-loops |
-| `untitled` | Your own Claude skills (coming) | see `claude-skills/untitled/README.md` |
+| `untitled` | Your own Claude skills | review-before-handoff |
 
 ### Bot Skills
 
@@ -77,6 +77,7 @@ Inside Claude Code:
 /plugin install short-form@untitled-skills
 /plugin install svelte@untitled-skills
 /plugin install gamification@untitled-skills
+/plugin install untitled@untitled-skills
 ```
 
 `marketplace update` refreshes plugins you already have but does not install new ones: when a new plugin lands here, run its `/plugin install` once on each machine.
