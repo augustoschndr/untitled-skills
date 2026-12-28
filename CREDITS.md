@@ -30,6 +30,7 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | builder | `skill-creator` | anthropics/skills | Apache-2.0 |
 | builder | `technical-writer` | vercel-labs/deepsec | Apache-2.0 |
 | builder | `webapp-testing` | anthropics/skills | Apache-2.0 |
+| builder | `ce-compound` | EveryInc/compound-engineering-plugin@bbc8930 (house section for untitledfolderr.co added on top) | MIT |
 | office-docs | `doc-coauthoring` | anthropics/skills | Apache-2.0 |
 | office-docs | `docx` | anthropics/skills | Apache-2.0 |
 | office-docs | `internal-comms` | anthropics/skills | Apache-2.0 |
@@ -42,6 +43,7 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | content | `launch` | coreyhaines31/marketingskills (evals folder left out) | MIT |
 | content | `marketing-psychology` | coreyhaines31/marketingskills (evals folder left out) | MIT |
 | content | `social` | coreyhaines31/marketingskills (evals folder left out) | MIT |
+| content | `brag-slim` | latent-spaces/brag@51a7c5a (house section for untitledfolderr.co added on top) | MIT |
 | gamification | `gamification-loops` | omer-metin/skills-for-antigravity (copied, not linked: the link installed all 460 of its skills) | Apache-2.0 |
 | threejs | `threejs-*` (13 skills) | cloudai-x/threejs-skills | MIT |
 | mengto | 19 skills from `agent-skills/ui` and `agent-skills/video-editing` (one row for the set; names in the README) | MengTo/Skills | MIT |
