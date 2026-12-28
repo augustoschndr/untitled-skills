@@ -54,10 +54,6 @@
         "source": "github",
         "repo": "Leonxlnx/taste-skill"
       },
-      "strict": false,
-      "skills": [
-        "./skills/taste-skill"
-      ],
       "description": "Linked from upstream: company websites at a high taste bar, checked in a real browser.",
       "category": "design"
     },
