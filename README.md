@@ -16,18 +16,18 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 | Plugin | What it's for | Skills |
 |---|---|---|
 | `design` | Interfaces, brand and visuals | unslop, frontend-design, ui-ux-pro-max, ckm-design, ckm-brand, ckm-design-system, ckm-banner-design, ckm-slides, ckm-ui-styling, shadcn, migrate-radix-to-base, information-architecture, navigation-patterns, appllama-app-design, canvas-design, algorithmic-art, theme-factory, web-artifacts-builder, web-design-guidelines, responsive-strategy |
-| `builder` | Building with Claude | skill-creator, mcp-builder, webapp-testing, claude-api, technical-writer, deepsec |
+| `builder` | Building with Claude | skill-creator, mcp-builder, webapp-testing, claude-api, technical-writer, deepsec, ce-compound |
 | `office-docs` | Office files and writing | docx, pdf, pptx, xlsx, doc-coauthoring, internal-comms |
 | `scroll-world` | Scroll-scrubbed landing pages (installed from upstream) | scroll-world |
 | `threejs` | 3D on the web | threejs-fundamentals, -geometry, -materials, -lighting, -textures, -shaders, -animation, -loaders, -postprocessing, -interaction, -asset-pipeline, -react-three-fiber, -performance |
 | `mengto` | Meng To's UI craft and video editing | no-ai-design-slop, audit-ai-design-slop, design-first-ui-prompting, refract-liquid-glass, moss-glass-controls, shade-glass-button-press, segmented-field-menu, tiktok-post, short-release, room-short-9x16, long-video-to-short, techniques-short, making-of-film, project-to-tutorial-film and 5 more |
-| `taste-skill` | Company websites at a high taste bar (installed from upstream) | taste-skill |
+| `taste-skill` | Company websites at a high taste bar (installed from upstream) | taste-skill, taste-copywriting |
 | `impeccable` | Polish, audit and critique commands plus the anti-slop patterns (installed from upstream; its hooks run a small checker after file edits) | impeccable |
 | `gsap-skills` | GSAP animation, official (installed from upstream) | gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-utils, gsap-react, gsap-frameworks, gsap-performance |
 | `emil` | Emil Kowalski's motion and UI craft (installed from upstream) | animate, choreograph, gestures, review-animations, improve-animations, apple-design, break-ui, prototype and 14 more |
 | `imagegen-skills` | Website comps and brand kits as images, then image-to-code (installed from upstream) | imagegen-frontend-web, image-to-code, brandkit |
 | `ponytail` | Lazy senior dev mode: smallest complete change, YAGNI, tests for risky logic (installed from upstream) | ponytail, ponytail-review, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-task-to-pr, ponytail-help |
-| `content` | Copy, organic social and content strategy | copywriting, copy-editing, social, content-strategy, marketing-psychology, launch |
+| `content` | Copy, organic social and content strategy | copywriting, copy-editing, social, content-strategy, marketing-psychology, launch, brag-slim |
 | `short-form` | Short-form video: hooks, scripts, Reels and Shorts (installed from upstream) | viral-hooks, viral-short-form, viral-short-form-ideas, viral-instagram-reels, viral-youtube-shorts, viral-captions-and-ctas |
 | `svelte` | Official Svelte 5 and SvelteKit skills (installed from upstream) | svelte-code-writer, svelte-core-bestpractices |
 | `gamification` | Streaks, points and reward loops for habit apps | gamification-loops |
