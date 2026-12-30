@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Baltha's curated skills library for untitledfolderr.co: design, builder, content and office-docs plugins, plus pointers to linked tools.",
-    "version": "0.6.0"
+    "version": "0.7.0"
   },
   "plugins": [
     {
@@ -156,7 +156,7 @@
     {
       "name": "untitled",
       "source": "./claude-skills/untitled",
-      "description": "Baltha's own skills: how Claude works for untitledfolderr.co, starting with the review pass before every handoff.",
+      "description": "Baltha's own skills: how Claude works for untitledfolderr.co, such as the review pass before every handoff and short app demo clips.",
       "category": "productivity"
     }
   ]

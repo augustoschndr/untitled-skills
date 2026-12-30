@@ -63,6 +63,8 @@ Linked from upstream, not copied (the marketplace installs them straight from th
 
 The `scroll-world` plugin is not copied: the marketplace installs it straight from [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT).
 
+The `untitled` plugin is our own writing, so it has no upstream. `app-demo` started from ideas in "D3motion updated", a skill file with no named author or license. Its text and code were written fresh here; none was copied.
+
 Notes on bundled files inside copied skills:
 - `mengto` skills ship Geist fonts (SIL OFL 1.1, `OFL.txt` next to the fonts), sound effects under their own MIT notice, and three.js (MIT). `techniques-short` had its description quoted so its YAML front matter parses; nothing else was changed.
 - Not added from anthropics/skills: `brand-guidelines` (applies Anthropic's own brand, which would fight your identity), `academy-guide` and `discernment-nudge` (they add a nudge to every reply), `slack-gif-creator` (Slack only). Everything else from that repo was already here.
