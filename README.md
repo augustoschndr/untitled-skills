@@ -31,7 +31,7 @@ The library has two sections. They share one format (a `skills/<name>/SKILL.md` 
 | `short-form` | Short-form video: hooks, scripts, Reels and Shorts (installed from upstream) | viral-hooks, viral-short-form, viral-short-form-ideas, viral-instagram-reels, viral-youtube-shorts, viral-captions-and-ctas |
 | `svelte` | Official Svelte 5 and SvelteKit skills (installed from upstream) | svelte-code-writer, svelte-core-bestpractices |
 | `gamification` | Streaks, points and reward loops for habit apps | gamification-loops |
-| `untitled` | Your own Claude skills | review-before-handoff |
+| `untitled` | Your own Claude skills | review-before-handoff, app-demo |
 
 ### Bot Skills
 
