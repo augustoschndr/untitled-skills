@@ -17,6 +17,7 @@ This skill decides what happens and when. Others decide the rest. For Baltha's o
 | How an interaction feels in the live app | `emil` (`emil-design-eng`, `gestures`, `choreograph`) |
 | Rendering to a video file | `hyperframes-video` and HyperFrames |
 | A launch video of about 20 seconds with music | `brag-slim` |
+| A film with designed type, transitions and a score | `cinetic-studio` |
 | A tutorial with a voice | the `mengto` video skills |
 | Any words on screen | `copywriting`, in the account's language |
 

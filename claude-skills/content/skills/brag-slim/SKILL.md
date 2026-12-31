@@ -9,7 +9,7 @@ description: Turn a project directory or a website URL into a short, shareable l
 
 These notes win over the rest of this skill.
 
-- **When to use it:** a launch video of about 20 seconds with music, for a finished project, app or site. For a checkpoint or X thread clip, use the `visual-identity` skill instead (8 to 9 seconds, silent, looping).
+- **When to use it:** a launch video of about 20 seconds with music, for a finished project, app or site. For a checkpoint or X thread clip, use the `visual-identity` skill instead (8 to 9 seconds, silent, looping). For a longer film with designed type, transitions and a score, use `cinetic-studio`.
 - **Which look:** Baltha's own posts and untitledfolderr.co follow the whole `visual-identity` skill, except its 8 to 9 second, silent and looping rules. The tone presets below set the pacing and never override that look. Reate, Caddu and client projects keep the project's own brand.
 - **Poster frame:** the glitch never appears in a still, so `brag.jpg` and frame 0 must be clean.
 - **Words:** no em dashes, and no client names or numbers without Baltha's OK. Sample data says it is sample data. Write in the account's language: Portuguese for Reate, English for Baltha's build in public posts.

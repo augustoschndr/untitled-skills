@@ -44,6 +44,7 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | content | `marketing-psychology` | coreyhaines31/marketingskills (evals folder left out) | MIT |
 | content | `social` | coreyhaines31/marketingskills (evals folder left out) | MIT |
 | content | `brag-slim` | latent-spaces/brag@51a7c5a (house section for untitledfolderr.co added on top) | MIT |
+| content | `cinetic-studio` | Leonxlnx/cinetic@07e41b2 (house section for untitledfolderr.co added on top, two pointers added to the description; the older `cinetic` Remotion kit left out) | MIT |
 | gamification | `gamification-loops` | omer-metin/skills-for-antigravity (copied, not linked: the link installed all 460 of its skills) | Apache-2.0 |
 | threejs | `threejs-*` (13 skills) | cloudai-x/threejs-skills | MIT |
 | mengto | 19 skills from `agent-skills/ui` and `agent-skills/video-editing` (one row for the set; names in the README) | MengTo/Skills | MIT |

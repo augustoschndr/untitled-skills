@@ -10,7 +10,7 @@ license: MIT
 
 These notes win over the rest of this skill.
 
-- **When to use it:** a film that carries an idea, with designed type, transitions and a score, when the brief is worth hours of work. Quick launch video from a project or URL: `brag-slim`. One app action with a cursor: `app-demo`. Checkpoint and X thread clips: `visual-identity`.
+- **When to use it:** a film that carries an idea, with designed type, transitions and a score, when the brief deserves a longer production. Quick launch video from a project or URL: `brag-slim`. One app action with a cursor: `app-demo`. Checkpoint and X thread clips: `visual-identity`.
 - **Which look:** Baltha's own posts and untitledfolderr.co follow `visual-identity` for type, color and layout, including its handwritten last word, which is the one exception to the sans serif rule below. Its 8 to 9 second, silent and looping rules are for thread clips, not for these films. Reate, Caddu and client projects keep the project's own brand.
 - **Words:** no em dashes, and no client names or numbers without Baltha's OK. Sample data says it is sample data. Write in the account's language: Portuguese for Reate, English for Baltha's build in public posts.
 - **Music:** the catalog in `references/` lists other people's recordings, each with its own terms. Recheck the license of every track used and put the credit line in the post copy. Never put a recording in a repository.
