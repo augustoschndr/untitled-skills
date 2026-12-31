@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Baltha's curated skills library for untitledfolderr.co: design, builder, content and office-docs plugins, plus pointers to linked tools.",
-    "version": "0.7.0"
+    "version": "0.8.0"
   },
   "plugins": [
     {
@@ -112,7 +112,7 @@
     {
       "name": "content",
       "source": "./claude-skills/content",
-      "description": "Content and copy: copywriting, copy editing, organic social, content strategy, marketing psychology, launches and launch videos.",
+      "description": "Content and copy: copywriting, copy editing, organic social, content strategy, marketing psychology, launches, launch videos and motion design films.",
       "category": "marketing"
     },
     {
