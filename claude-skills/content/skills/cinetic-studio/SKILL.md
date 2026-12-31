@@ -11,10 +11,11 @@ license: MIT
 These notes win over the rest of this skill.
 
 - **When to use it:** a film that carries an idea, with designed type, transitions and a score, when the brief deserves a longer production. Quick launch video from a project or URL: `brag-slim`. One app action with a cursor: `app-demo`. Checkpoint and X thread clips: `visual-identity`.
-- **Which look:** Baltha's own posts and untitledfolderr.co follow `visual-identity` for type, color and layout, including its handwritten last word, which is the one exception to the sans serif rule below. Its 8 to 9 second, silent and looping rules are for thread clips, not for these films. Reate, Caddu and client projects keep the project's own brand.
+- **Which look:** Baltha's own posts and untitledfolderr.co follow `visual-identity` for type, color and layout, including its handwritten last word, which is the one exception to the sans serif rule below. Its 8 to 9 second, silent and looping rules are for thread clips, not for these films. Headlines may move here, since moving type is the point. The poster frame is a clean, finished image without the glitch. Reate, Caddu and client projects keep the project's own brand.
 - **Words:** no em dashes, and no client names or numbers without Baltha's OK. Sample data says it is sample data. Write in the account's language: Portuguese for Reate, English for Baltha's build in public posts.
 - **Music:** the catalog in `references/` lists other people's recordings, each with its own terms. Recheck the license of every track used and put the credit line in the post copy. Never put a recording in a repository.
 - **Tools:** in a cloud thread run `apt-get install -y libegl1 libgl1` (add `sudo` if needed) before the drawing tools, or `skia` fails to load. Install the Python packages in a virtual environment inside the film project, never inside this skill. Write all output outside this folder.
+- **House fonts:** `kinetic.title` and `lettering.caption` refuse bold and handwritten faces. For Lato 700 and Folder Hand use `lettering.shape(...).place(...)`, with `font/FolderHand.ttf` from the `visual-identity` skill, not the woff2.
 - **Posting:** deliver the film, its source and the credits for Baltha to approve. Never post them.
 
 Deliver a playable film and editable source outside this folder. Make its point clear on mute. Put the best idea into the movement.
