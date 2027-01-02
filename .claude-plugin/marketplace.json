@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Baltha's curated skills library for untitledfolderr.co: design, builder, content and office-docs plugins, plus pointers to linked tools.",
-    "version": "0.8.0"
+    "version": "0.9.0"
   },
   "plugins": [
     {
@@ -18,7 +18,7 @@
     {
       "name": "builder",
       "source": "./claude-skills/builder",
-      "description": "Building with Claude: create skills and MCP servers, test web apps, use the Claude API, write developer docs, run deepsec scans, save the lessons of solved problems.",
+      "description": "Building with Claude: agree on the plan first, prototype screens, diagnose bugs, create skills and MCP servers, test web apps, use the Claude API, write developer docs, run deepsec scans, save the lessons of solved problems.",
       "category": "development"
     },
     {
