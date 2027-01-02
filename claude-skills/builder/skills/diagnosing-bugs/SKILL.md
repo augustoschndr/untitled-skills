@@ -1,9 +1,19 @@
 ---
 name: diagnosing-bugs
-description: Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
+description: Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose" or "debug this", or when something is broken, failing or slow and the cause is not obvious, comes and goes, or a first fix failed. Not for an obvious one-line fix.
 ---
 
 # Diagnosing Bugs
+
+## In untitledfolderr.co work (read first)
+
+These notes win over the rest of this skill.
+
+- **Cause already visible:** fix it, check it and skip the phases. For jumpy layout, animation or 3D speed, use the skill made for that.
+- **Live apps:** read logs freely, but ask Baltha before adding debug code, changing settings or replaying requests in production. Never loop a request that sends a WhatsApp message, an email or a payment.
+- **Keep out:** client names, phone numbers and lead data, as well as secrets, from anything you show or save.
+- **Explain it plainly:** tell Baltha what was broken, why, and how you know it is fixed. Keep the ranked guesses in the work log unless Baltha has to choose.
+- **After a hard fix:** run `ce-compound` if the lesson would save the next thread real time.
 
 A discipline for hard bugs. Skip phases only when explicitly justified.
 

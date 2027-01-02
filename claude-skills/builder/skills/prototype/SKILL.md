@@ -5,6 +5,17 @@ description: Build a throwaway prototype to answer a design question. Use when t
 
 # Prototype
 
+## In untitledfolderr.co work (read first)
+
+These notes win over the rest of this skill.
+
+- **Refero sets the directions.** For the UI branch, run `refero-design` first on its visual exploration path and take one reference-locked direction per variant. Don't ask Baltha to choose yet: Baltha chooses from the built variants, and the winner becomes the locked direction. The product's own brand, tokens and components stay the same in every variant. Then build the winner properly with the design skills. If `refero-design` is not installed, say so and work from the product's brand and `frontend-design`.
+- **Small fix inside an existing design:** skip this skill and follow the design.
+- **Let Baltha see it:** Baltha can't open a dev server running in a cloud thread. Post a phone and a desktop screenshot of every variant, named A, B and C. Give a local address only when the work runs on Baltha's Mac.
+- **Not `emil:prototype`:** that one is for a single small component and runs only when Baltha types it.
+- **Sample data only:** this changes `UI.md`. Keep the existing page's layout, but swap its data fetching for realistic made-up data. Show no real clients, leads or payments in a prototype or its screenshots, and no writes to a live database.
+- **Keeping the losers:** if this thread may push only its own branch, save the variants under `/mnt/project-files/prototypes/<name>/` instead of a throwaway branch. Never merge the switcher.
+
 A prototype is **throwaway code that answers a question**. The question decides the shape.
 
 ## Pick a branch

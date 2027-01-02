@@ -5,6 +5,16 @@ description: Build and sharpen a project's domain model. Use when discussing cod
 
 # Domain Modeling
 
+## In untitledfolderr.co work (read first)
+
+These notes win over the rest of this skill.
+
+- **Start from the words already settled:** project memory and the repo's docs define the brands, Folders and offers. Don't invent a second meaning. If two sources disagree, ask Baltha which one is right.
+- **Where it lands:** in the repo it describes, on the branch of the work in progress, so Baltha reviews it in the pull request. Never push to the default branch.
+- **Make it findable:** when you create `GLOSSARY.md`, check that the repo's `CLAUDE.md` (or `AGENTS.md`) tells agents to read it. If it doesn't, add that one line. If neither file exists, create `CLAUDE.md` with only that line.
+- **Keep out:** secrets, client names, lead data, prices and contract terms.
+- **Language:** write definitions in English. Keep the Portuguese word when that is what the app shows.
+
 Actively build and sharpen the project's domain model as you design. This is the *active* discipline: challenging terms, inventing edge-case scenarios, and writing the glossary and decisions down the moment they crystallise. (Merely *reading* `GLOSSARY.md` for vocabulary is not this skill: that's a one-line habit any skill can do. This skill is for when you're changing the model, not just consuming it.)
 
 ## File structure
