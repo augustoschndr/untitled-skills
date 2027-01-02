@@ -1,7 +1,19 @@
 ---
 name: grilling
-description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
+description: Grill the user relentlessly about a plan, decision, or idea. Use for big or unclear work, when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. Not for small changes or clear requests.
 ---
+
+## In untitledfolderr.co work (read first)
+
+These notes win over the rest of this skill.
+
+- **Only for big or unclear work:** a new product, a new Folder, a flow with money or client data, or a plan Baltha asks to test. For a small change, a fix or a clear request, skip this skill and do the work.
+- **Keep rounds short:** at most five questions, the ones that change the most first, in plain words without code terms. Carry the rest into the next round. Baltha often reads on a phone.
+- **Look first:** check the repo, project memory and earlier decisions before asking. Look facts up yourself instead of sending a sub-agent.
+- **Small choices are yours:** if it is easy to change later, pick the recommended answer and list it at the end as an assumption.
+- **After the last round:** sum up what was agreed in a few lines and get one yes. If the next step is a screen, take the agreed brief to `refero-design`.
+
+## The interview
 
 Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
 
