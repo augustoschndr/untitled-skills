@@ -31,6 +31,11 @@ Every skill in this library was copied from an openly licensed upstream reposito
 | builder | `technical-writer` | vercel-labs/deepsec | Apache-2.0 |
 | builder | `webapp-testing` | anthropics/skills | Apache-2.0 |
 | builder | `ce-compound` | EveryInc/compound-engineering-plugin@bbc8930 (house section for untitledfolderr.co added on top) | MIT |
+| builder | `grilling` | mattpocock/skills@03e803c (house section for untitledfolderr.co added on top, narrower description; `agents/` folder left out) | MIT |
+| builder | `grill-with-docs` | mattpocock/skills@03e803c (Claude may start it, description and skill names adjusted; `agents/` folder left out) | MIT |
+| builder | `domain-modeling` | mattpocock/skills@03e803c (house section for untitledfolderr.co added on top; `agents/` folder left out) | MIT |
+| builder | `prototype` | mattpocock/skills@03e803c (house section for untitledfolderr.co added on top; `agents/` folder left out) | MIT |
+| builder | `diagnosing-bugs` | mattpocock/skills@03e803c (house section for untitledfolderr.co added on top, narrower description; `agents/` folder left out) | MIT |
 | office-docs | `doc-coauthoring` | anthropics/skills | Apache-2.0 |
 | office-docs | `docx` | anthropics/skills | Apache-2.0 |
 | office-docs | `internal-comms` | anthropics/skills | Apache-2.0 |
